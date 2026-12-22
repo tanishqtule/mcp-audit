@@ -1,0 +1,33 @@
+{
+  "weather": {
+    "tools": [
+      {
+        "name": "get_forecast",
+        "description": "Get the weather forecast for a city.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "city"
+          ]
+        }
+      },
+      {
+        "name": "get_alerts",
+        "description": "Get active weather alerts for a region.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "region": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

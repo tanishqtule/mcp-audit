@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/me"]
+    },
+    "weather": {
+      "command": "uvx",
+      "args": ["mcp-weather-demo"],
+      "env": { "WEATHER_API_KEY": "q8Zr2LmN0vXt5bKw7JhY3pDsT1" }
+    },
+    "notes-remote": {
+      "url": "http://notes.example.com/mcp",
+      "headers": { "Authorization": "Bearer ${env:NOTES_TOKEN}" }
+    },
+    "runner": {
+      "command": "bash",
+      "args": ["-c", "cd ~/tools && ./start-server.sh"]
+    }
+  }
+}
